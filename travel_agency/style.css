@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar{
+    background:url("https://i.pinimg.com/736x/e2/6d/35/e26d352c8710bab40b472bca96997506.jpg")center/cover;
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+
+.hero{
+    height:100vh;
+    position:relative;
+    background-size:cover;
+    background-position:center;
+    transition:background-image 1.2s ease-in-out;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.35);
+}
+
+.hero-overlay{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+.hero-btn{
+    display:inline-flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+
+    background:aqua;   
+    color: black;
+    padding:14px 26px;
+    font-weight:bold;
+    text-decoration:none;
+    border-radius:6px;
+
+    margin-top:200px;     
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:rgb(3, 254, 3);   
+}
+
+
+
+@media(max-width:768px){
+    .navbar{
+        flex-direction:column;
+    }
+}
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    width:260px;
+    background:#f2f2f2;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:transform 0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0 5px;
+}
+
+.card p{
+    padding-bottom:15px;
+}
+
+.animate{
+    opacity:0;
+    transform:translateY(30px);
+    transition:1s;
+}
+
+.animate.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.highlight{
+    animation: pulse 1.5s infinite;
+    text-align: center;
+    color: rgb(35, 255, 2);
+}
+
+@keyframes pulse{
+    0%,100%{opacity:1;}
+    50%{opacity:0.6;}
+}
+
+.hg{
+   /* animation: pulse 1.5s infinite;*/
+    text-align: center;
+    color: black;
+}
+
+.card-btn{
+    display:inline-block;
+    margin:15px 0 20px;
+    padding:8px 18px;
+    background:#07f60756;
+    color:black;
+    text-decoration:none;
+    border-radius:4px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.card-btn:hover{
+    background:#07f60756;
+}
+
+.section{
+    text-align: center;
+}
